@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { profile } from "@/data/resume";
 import { DARK_THEMES, LIGHT_THEMES } from "@/data/themes";
 import { setMode, setThemeByName } from "@/lib/theme";
 
@@ -252,14 +251,6 @@ export default function Nav() {
         <div className="flex items-center gap-2.5">
           <ThemeDropdown />
           <ModeToggle />
-          <a
-            href={profile.resumeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="glass-chip rounded-full border border-accent/40 px-4 py-1.5 text-sm text-accent transition-colors hover:bg-accent/10"
-          >
-            Resume
-          </a>
         </div>
       </nav>
     </header>

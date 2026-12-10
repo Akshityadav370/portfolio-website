@@ -47,7 +47,7 @@ export const EXHIBITS: Exhibit[] = [
       z,
       title: `Open ${job.company} archive`,
       label: job.company,
-      text: `${job.period} · ${job.role}. ${job.summary}`,
+      text: `${job.period} · ${job.role}.`,
       kind: "archive",
       index,
     };
@@ -102,9 +102,9 @@ export const EXHIBITS: Exhibit[] = [
     x: 26.5,
     y: 0,
     z: 40,
-    title: "Read my résumé",
-    label: "MY RÉSUMÉ",
-    text: `${education.degree} · ${education.school}. Explore the résumé or connect online.`,
+    title: "Connect online",
+    label: "CONNECT",
+    text: `${education.degree} · ${education.school}. Connect online.`,
     kind: "dossier",
   },
 ];

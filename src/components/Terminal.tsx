@@ -13,7 +13,6 @@ const HELP: [string, string][] = [
   ["projects", "what I've built"],
   ["skills", "what I work with"],
   ["contact", "how to reach me"],
-  ["resume", "open my resume (pdf)"],
   ["theme", "theme list · theme <name> · theme shuffle"],
   ["mode", "mode dark · mode light"],
   ["clear", "clear the screen"],
@@ -80,9 +79,6 @@ function run(input: string): { out: string[]; action?: "clear" | "exit" } {
           `  linkedin  ${profile.linkedin}`,
         ],
       };
-    case "resume":
-      window.open(profile.resumeUrl, "_blank", "noopener");
-      return { out: ["opening resume…"] };
     case "theme": {
       if (arg === "list" || arg === "") {
         return {
@@ -110,7 +106,7 @@ function run(input: string): { out: string[]; action?: "clear" | "exit" } {
     case "whoami":
       return { out: ["visitor — but you can fix that, run `contact`"] };
     case "ls":
-      return { out: ["experience/  projects/  skills/  contact/  resume.pdf"] };
+      return { out: ["experience/  projects/  skills/  contact/"] };
     case "pwd":
       return { out: ["/home/akshit/portfolio"] };
     case "sudo":

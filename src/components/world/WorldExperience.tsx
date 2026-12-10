@@ -116,12 +116,6 @@ function Dossier({ zone, index }: { zone: ZoneId; index?: number }) {
               </small>
               <h3>{job.company}</h3>
               <p className="world-accent">{job.role}</p>
-              <p>{job.summary}</p>
-              <ul>
-                {job.highlights.map((h) => (
-                  <li key={h}>{h}</li>
-                ))}
-              </ul>
               <p className="world-stack">{job.stack.join(" / ")}</p>
             </article>
           ))}
@@ -220,9 +214,6 @@ function Dossier({ zone, index }: { zone: ZoneId; index?: number }) {
           <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">
             LinkedIn ↗
           </a>
-          <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer">
-            Résumé ↗
-          </a>
         </div>
       </>
     );
@@ -250,9 +241,6 @@ function Dossier({ zone, index }: { zone: ZoneId; index?: number }) {
           </div>
         ))}
       </div>
-      <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer">
-        Read the full résumé ↗
-      </a>
     </>
   );
 }
@@ -587,13 +575,6 @@ export default function WorldExperience() {
               )}
               {snapshot.exhibit.kind === "dossier" && (
                 <div className="world-link-row">
-                  <a
-                    href={profile.resumeUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Open résumé ↗
-                  </a>
                   <a
                     href={profile.linkedin}
                     target="_blank"
