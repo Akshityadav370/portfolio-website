@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { profile } from "@/data/resume";
 import Symbols from "./Symbols";
 import { SoundToggle } from "./TrialAudio";
 
@@ -45,14 +44,6 @@ export default function TrialNav() {
         </div>
         <div className="trial-nav-actions">
           <SoundToggle />
-          <a
-            className="trial-resume"
-            href={profile.resumeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Résumé ↗
-          </a>
           <button
             className="trial-menu"
             aria-expanded={open}

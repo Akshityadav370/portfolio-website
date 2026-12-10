@@ -132,47 +132,17 @@ export default function ExperienceSection() {
                     </span>
                   )}
                 </div>
-                <p className="commit-summary mt-3 max-w-xl leading-relaxed text-muted">
-                  {job.summary}
-                </p>
-
-                <details open className="group mt-3">
-                  <summary className="w-fit cursor-pointer list-none font-mono text-xs text-accent transition-opacity hover:opacity-80 [&::-webkit-details-marker]:hidden">
+                <div className="mt-4 flex flex-wrap gap-2">
+                  {job.stack.map((tech) => (
                     <span
-                      aria-hidden
-                      className="mr-1 inline-block transition-transform group-open:rotate-90"
+                      key={tech}
+                      className="glass-chip inline-flex items-center gap-1.5 rounded-full border border-edge px-3 py-1 font-mono text-xs text-muted"
                     >
-                      ▸
+                      <SkillIcon name={tech} size={12} />
+                      {tech}
                     </span>
-                    git show · {job.highlights.length} changes
-                  </summary>
-                  <ul className="mt-4 space-y-2.5">
-                    {job.highlights.map((highlight) => (
-                      <li
-                        key={highlight}
-                        className="flex max-w-lg gap-3 text-sm text-muted"
-                      >
-                        <span aria-hidden className="mt-0.5 text-accent">
-                          +
-                        </span>
-                        <span className="commit-highlight leading-relaxed">
-                          {highlight}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {job.stack.map((tech) => (
-                      <span
-                        key={tech}
-                        className="glass-chip inline-flex items-center gap-1.5 rounded-full border border-edge px-3 py-1 font-mono text-xs text-muted"
-                      >
-                        <SkillIcon name={tech} size={12} />
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
-                </details>
+                  ))}
+                </div>
               </li>
             </Reveal>
           );

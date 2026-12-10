@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { profile } from "@/data/resume";
 
 const sections = ["projects", "experience", "skills", "contact"];
 
@@ -63,14 +62,6 @@ export default function WorkshopNav() {
           ))}
         </div>
         <div className="nav-actions">
-          <a
-            className="resume-link"
-            href={profile.resumeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Résumé <span aria-hidden="true">↗</span>
-          </a>
           <button
             className="mobile-menu"
             aria-controls="section-navigation"
